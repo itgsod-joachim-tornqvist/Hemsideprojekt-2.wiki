@@ -1,12 +1,30 @@
 Welcome to the Hemsideprojekt-2 wiki!
-# Planering 
+# 1. Planering 
 
 
 ## 1.1 Kundbeskrivning
-
-
+En kommunal gymnasieskola med cirka 400 elever. 
+Skolan heter ASPFMC(AllaSomPluggarFörMadCash) och ligger i Huddinge. 
 
 ## 1.2 Målgrupp, Personas och Scenarios
+### Målgrupp
+En av många målgrupper som sidan söker sig till är ungdomar, dvs. blivande studenter eller nuvarande studenter.
+Andra målgruppen är: Vuxna, dvs. föräldrar vars elever skall börja på skolan. Föräldrarnas mål med sidan är att få ut så mycket information av skolan som möjligt innan eleven skall börja.  
+och den sista valda målgruppen är lärare på skolan samt lärare som vill söka jobb på skolan.
+
+Gemensamt mellan målgrupper: De vill alla ha mycket information om kurser och klasser. 
+
+### Persona 1
+Evert Gustavsson, 15 årig kille som är ute efter en gymnasieskola att börja studera i. 
+Evert går för tillfället i 9:an och börjar nästa år på gymnasiet. Hans intressen är att spela spel med kompisar och sin mor samt att umgås med kompisar över ett glas chokladmjölk på söndagarna. Evert ser sig själv som en cool, hip och ung kille med mycket energi och intelligens att dela med världen.
+
+### Persona 2
+Marco Syltalainen är 45 år gammal och har två söner på 17 och 16 år gamla. På fritiden älskar Marco att spela en fysisk aktivitet:badminton, med kompisar. Han tycker även väldigt mycket om att basta direkt efter som en äkta finne samt ta en stor bit kött med sina söner.  
+Förutom detta så jobbar Marco 40h i veckan på favorit företaget: K-rauta. Marco jobbar här eftersom han själv är finsk-svensk och han ser sig själv som en man av "det rätta virket". 
+
+### Persona 3
+
+
 
 ## 1.3 Mockup
 
