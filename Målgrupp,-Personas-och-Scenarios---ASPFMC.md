@@ -23,6 +23,7 @@ Marco Syltalainen är 45 år gammal och har två söner på 17 och 16 år gamla.
 Förutom detta så jobbar Marco 40h i veckan på favorit företaget: K-rauta. Marco jobbar här eftersom han själv är finsk-svensk och han ser sig själv som en man av "det rätta virket". 
 
 ### Persona 3
+Rut Jönsson, 35 år gammal. Rut är utbildad till lärare på gymnasienivå, hon undervisar i Svenska och historia. Hon har precis slutat sitt tidigare jobb på HittapåSkolan i Tumba och siktar på att nu vidga sina vyer på en ny skola. På fritiden brukar Rut sticka kläder med sina väninnor. 
 
 
 
