@@ -25,7 +25,7 @@ Evert Gustavsson ska nu börja på ett gymnasium och har sett och hört mycket o
 Marco Syltalainen är 45 år gammal och har två söner på 17 och 16 år gamla. På fritiden älskar Marco att spela en fysisk aktivitet:badminton, med kompisar. Han tycker även väldigt mycket om att basta direkt efter som en äkta finne samt ta en stor bit kött med sina söner.  
 Förutom detta så jobbar Marco 40h i veckan på favorit företaget: K-rauta. Marco jobbar här eftersom han själv är finsk-svensk och han ser sig själv som en man av "det rätta virket". 
 
-##Scenario 2
+### Scenario 2
 Marco letar tillsammans med sina söner efter en bra skola för 
 
 ### Persona 3
