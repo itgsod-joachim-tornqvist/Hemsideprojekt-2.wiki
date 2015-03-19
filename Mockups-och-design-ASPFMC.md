@@ -1,6 +1,6 @@
 #1.3 Mockup
 Mars 19, jag har nu gjort 3/5 mockups och valt färgschemat jag vill använda. 
-![](file://localhost/Users/joachim.tornqvist/Desktop/Screen%20Shot%202015-03-19%20at%2013.40.53.png)
+![](http://imgur.com/ugBoOFP)
 
 ##1.3.1 CRAP & Rule of Thirds
 
