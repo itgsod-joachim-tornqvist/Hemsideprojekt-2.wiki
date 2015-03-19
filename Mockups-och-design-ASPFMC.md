@@ -1,7 +1,6 @@
 #1.3 Mockup
 Mars 19, jag har nu gjort 3/5 mockups och valt färgschemat jag vill använda. 
-![](http://imgur.com/ugBoOFP)
-
+![](http://i.imgur.com/ugBoOFP.png)
 ##1.3.1 CRAP & Rule of Thirds
 
 ##1.3.2 Färgteman
