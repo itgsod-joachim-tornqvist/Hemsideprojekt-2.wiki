@@ -16,4 +16,4 @@ Saker jag kunde ha förbättrat:
 
 Men enligt mig så har detta varit ett grymt projekt att lära sig ifrån, eftersom jag faktiskt gjorde många misstag så lärde jag mig förmodligen mer än många andra. Vid det här laget så vet jag exakt hur jag ska skriva html kod samt css kod utan problem. 
 
-##Dessa projekt lär studenterna hålla på med Html och css på ett roligt sätt som faktiskt fungerar!
+### Dessa projekt lär studenterna hålla på med Html och css på ett roligt sätt som faktiskt fungerar!
