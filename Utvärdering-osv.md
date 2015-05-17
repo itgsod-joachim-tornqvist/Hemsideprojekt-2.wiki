@@ -9,3 +9,11 @@ Saker jag gjorde bra:
 * Tog någorlunda vara på min tid
 * Lyckades komma på någonting annorlunda
 
+Saker jag kunde ha förbättrat: 
+* Var effektivare på lektioner
+* Var snabbare på att komma på en idé samt rita mockups
+* Inte dra ut på tid - ledde till att jag ej hann scan:a in mina mockups
+
+Men enligt mig så har detta varit ett grymt projekt att lära sig ifrån, eftersom jag faktiskt gjorde många misstag så lärde jag mig förmodligen mer än många andra. Vid det här laget så vet jag exakt hur jag ska skriva html kod samt css kod utan problem. 
+
+##Dessa projekt lär studenterna hålla på med Html och css på ett roligt sätt som faktiskt fungerar!
