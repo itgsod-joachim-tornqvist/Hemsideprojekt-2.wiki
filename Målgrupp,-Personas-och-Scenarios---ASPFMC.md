@@ -6,6 +6,9 @@ Welcome to the Hemsideprojekt-2 wiki!
 En kommunal gymnasieskola med cirka 400 elever. 
 Skolan heter ASPFMC(AllaSomPluggarFörMadCash) och ligger i Huddinge. 
 
+EDIT: En skola som handlar om djur och natur. Mestadels skogsjobb. 
+
+
 ## 1.2 Målgrupp, Personas och Scenarios
 ### Målgrupp
 En av många målgrupper som sidan söker sig till är ungdomar, dvs. blivande studenter eller nuvarande studenter.
@@ -29,7 +32,7 @@ Förutom detta så jobbar Marco 40h i veckan på favorit företaget: K-rauta. Ma
 Marco letar tillsammans med sina söner efter en bra skola för 
 
 ### Persona 3
-Rut Jönsson, 35 år gammal. Rut är utbildad till lärare på gymnasienivå, hon undervisar i Svenska och historia. Hon har precis slutat sitt tidigare jobb på HittapåSkolan i Tumba och siktar på att nu vidga sina vyer på en ny skola. På fritiden brukar Rut sticka kläder med sina väninnor. 
+Rut Jönsson, 35 år gammal. Rut är utbildad till lärare på gymnasienivå, hon undervisar i trädfällning. Hon har precis slutat sitt tidigare jobb på HittapåSkolan i Tumba och siktar på att nu vidga sina vyer på en ny skola. På fritiden brukar Rut sticka kläder med sina väninnor. 
 
 
 
